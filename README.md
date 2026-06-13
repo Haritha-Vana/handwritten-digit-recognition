@@ -55,4 +55,4 @@ handwritten_digit_recognition/
 ![Prediction Result](screenshots/prediction_result.png)
 
 ## GitHub Repository
-[Your GitHub link here]
+[https://github.com/Haritha-Vana/handwritten-digit-recognition]
